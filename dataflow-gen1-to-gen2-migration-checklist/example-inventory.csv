@@ -1,0 +1,4 @@
+flow,owner,route,baseline_recorded,dependencies_reviewed,refresh_plan,continuity_plan
+Demo Region Lookup,Example Owner,copy-first,yes,yes,confirmed,Leave original in service during testing
+Demo Orders,Example Owner,in-place,yes,yes,confirmed,Restore approved source snapshot and repoint consumers under the runbook
+Demo Archive,Example Owner,in-place,no,no,pending,
