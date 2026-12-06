@@ -6,6 +6,8 @@ A curated library of technical tutorials, decision frameworks, and error fixes f
 
 ## Dataflow Gen1 to Gen2 migration checklist (CSV)
 
+[Browse the CSV template, worked example, and validation checklist](./dataflow-gen1-to-gen2-migration-checklist/) without downloading the ZIP.
+
 [Get the migration kit](fabric-dataflow-migration-kit.zip) for Microsoft Fabric Dataflow Gen2 (CI/CD). The ZIP includes a blank CSV inventory, a fictional worked example, a local Python checker, and a post-migration validation checklist. No sign-in or Fabric credentials are required to use the files locally.
 
 Use the inventory to record who owns each flow, what depends on it, and how you will validate the first refresh. If you need the Gen1 original for parallel testing, consider a copy first. If you are planning an in-place replacement, check eligibility and downstream bindings before committing to that route.
