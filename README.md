@@ -22,3 +22,8 @@ Access the complete step-by-step tutorial series for free:
 [**Start the Microsoft Fabric Course**](https://ultimateinfoguide.com/free-microsoft-fabric-tutorial-a-step-by-step-learning-series/?utm_source=github&utm_medium=referral&utm_campaign=fabric_architecture_handbook&utm_content=learning_series)
 
 *Maintained by Ultimate Info Guide.*
+
+
+## Fabric CI/CD semantic model binding failed
+
+[Run the semantic model binding preflight](./semantic-model-binding-failed/): a synthetic example for distinguishing a missing connection ID from a valid ID listed after page one in fabric-cicd 1.5.0. The sample can be run offline without a Fabric workspace.
