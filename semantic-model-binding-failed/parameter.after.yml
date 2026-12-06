@@ -1,0 +1,7 @@
+# SYNTHETIC IDs. The intended TEST connection is visible on page one.
+# Never select a different real connection merely because it is on page one.
+semantic_model_binding:
+  models:
+    - semantic_model_name: Orders
+      connection_id:
+        TEST: "22222222-2222-4222-8222-222222222222"
