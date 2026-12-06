@@ -25,3 +25,6 @@ These are synthetic cases, not Fabric deployment logs. All 15 local unit tests p
 ## Before rerunning
 
 When strict binding fails, earlier writes can remain. Inspect the target and the deployment logs before retrying. See [Microsoft’s v1.5.0 binding notes](https://microsoft.github.io/fabric-cicd/1.5.0/how_to/parameterization/#binding-failures) for first-page lookup and failure behavior, or the [UIG Fabric CI/CD setup tutorial](https://ultimateinfoguide.com/microsoft-fabric-cicd-tutorial/?utm_source=github&utm_medium=referral&utm_campaign=fabric_cicd_binding&utm_content=setup_tutorial) for the broader deployment workflow.
+
+
+[Read UIG’s semantic model binding recovery guide](https://ultimateinfoguide.com/fabric-cicd-semantic-model-binding-failed/?utm_source=github&utm_medium=referral&utm_campaign=fabric_cicd_binding&utm_content=companion_readme) to see what may already be deployed and what to check before rerunning.
